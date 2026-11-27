@@ -1,6 +1,6 @@
-# Seyahat Otomasyon Sistemi 
+# Seyahat Otomasyon Sistemi (TripSync)
 
-Uçak bileti ve otel arama, gezilecek yerleri keşfetme/seçme ve tüm seçimleri “Seyahatim” sayfasında topluca görüntüleme özelliklerine sahip bir otomasyon sistemidir.
+Uçak bileti ve otel arama, gezilecek yerleri keşfetme/seçme ve tüm seçimleri "Seyahatim" sayfasında topluca görüntüleme özelliklerine sahip bir otomasyon sistemidir.
 
 ## Özellikler
 - Uçak bileti arama
@@ -10,4 +10,11 @@ Uçak bileti ve otel arama, gezilecek yerleri keşfetme/seçme ve tüm seçimler
 
 ## Teknolojiler
 - C#
+- MS SQL Server
+
+## Veritabanı
+Uçuş, otel ve gezilecek yer verileri, ekip tarafından tasarlanan MS SQL Server veritabanında tutulmaktadır.
+
+## Kurulum
+Projeyi Visual Studio ile açmak için `seyahatOtomasyon.sln` dosyasını kullanın.
 
